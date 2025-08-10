@@ -1,0 +1,27 @@
+/* Services.css */
+.service-card {
+  background: #fff;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 1.25rem;
+  margin: 0.5rem 0;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.service-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+  line-height: 1;
+  display: inline-block;
+}
+
+/* responsive tweak */
+@media (max-width: 576px) {
+  .service-card {
+    padding: 1rem;
+  }
+}
